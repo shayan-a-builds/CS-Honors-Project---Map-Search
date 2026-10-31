@@ -1,0 +1,10 @@
+non-square 4×6 with a wall column and gaps
+4 6
+0 0
+3 5
+0 0 0 1 0 0
+0 1 0 1 0 1
+0 1 0 0 0 0
+0 0 0 1 1 0
+
+Expected: Shortest steps: 8
