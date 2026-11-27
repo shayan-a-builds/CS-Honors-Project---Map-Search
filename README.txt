@@ -1,0 +1,3 @@
+CS 3358 report revision companion files
+
+The A* file and five datasets are unchanged student uploads. Dijkstra_grid.py is the AI-assisted zero-heuristic comparison. verify_experiments.py independently runs both modes and checks BFS distances and path validity. Run python3 verify_experiments.py in this directory to reproduce the maps and replace runs.csv (timings will vary). The original benchmark snapshot is included. For plots, install matplotlib, pandas and numpy, then run python3 plot_results.py. The report tables and prose must be updated if using new local measurements. Review and disclose the AI-assisted additions before submitting.
